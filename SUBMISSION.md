@@ -31,8 +31,6 @@ python partB/experiment.py
 
 ### Fixed policy, written before the experiments
 
-### Fixed policy, written before the experiments
-
 ```
  0 S   1 F   2 F   3 F
  4 F   5 H   6 F   7 H
